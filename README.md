@@ -39,15 +39,10 @@ Sentinel separates **tracking** from **recognition**: it tracks vehicles continu
 ## Key Features
 
 - **Multi-Camera Video Wall & Full-Screen Inspector:** Displays configurable camera grids (`2x3`, `2x4`, `3x4`, `All`), single-feed isolation mode, global pause/resume controls, local MP4 feed selection/upload, and a split-screen inspector with real-time ANPR overlays.
-  - `[Screenshot or Demo Video: Live Video Wall & Full-Screen Inspector]`
 - **Jitter-Free Vehicle Tracking & Sweet-Spot Capture:** Combines YOLOv8, Class-Agnostic NMS, and ByteTrack to maintain stable track IDs across fast and slow vehicles, archiving full-vehicle snapshots alongside 4x upscaled plate crops.
-  - `[Screenshot or Demo Video: Captured Vehicles & 4x Plate Crops Gallery]`
 - **Watchlist Management & Real-Time Threat Alerts:** Syncs target plates into a Redis Set for `O(1)` lookup, deduplicates repeat alerts, filters hits by severity (`CRITICAL`, `HIGH`, `MEDIUM`, `LOW`), and displays live toast notifications.
-  - `[Screenshot or Demo Video: Watchlist Manager & Active Threats Notification]`
 - **GIS Tracking & Vehicle Route Reconstruction:** Plots camera nodes, live vehicle detections, and multi-camera transit polylines on an interactive Leaflet map, paired with a plate search timeline.
-  - `[Screenshot or Demo Video: GIS Map Route Reconstruction & Vehicle Search]`
 - **Camera Registry & Frame-Verified System Health:** Supports bulk CSV camera onboarding, live frame-arrival health checks, and CSV exports for coverage gap analysis and detection logs.
-  - `[Screenshot or Demo Video: System Health Dashboard & Camera Registry]`
 
 ---
 
