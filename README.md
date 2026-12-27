@@ -12,6 +12,12 @@
 
 ---
 
+## Demo Video
+
+https://github.com/user-attachments/assets/97e74c16-ee54-4c2c-a7df-e36bda71b7eb
+
+---
+
 ## The Problem, Users & Usefulness
 
 ### The Problem
